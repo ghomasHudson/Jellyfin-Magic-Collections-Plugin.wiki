@@ -4,26 +4,50 @@ Open **Dashboard → Plugins → Magic Collections**, then paste one link per fi
 
 Use a public list page like [Letterboxd's Top 500 Films](https://letterboxd.com/official/list/letterboxds-top-500-films/). Magic Collections can't read private lists or watchlists from Letterboxd.
 
+**Examples**
+- https://letterboxd.com/stautis/list/good-films-90-minutes-or-less/
+- https://letterboxd.com/official/list/letterboxds-top-500-films/
+- https://letterboxd.com/dave/list/imdb-top-250/
+
 ## MDBList
 
 Use a public movie or show list page like [Top Movies of the Week](https://mdblist.com/lists/garycrawfordgc/top-movies-of-the-week), not its JSON export. The plugin doesn't read interactive JustWatch streaming charts.
+
+**Examples**
+- https://mdblist.com/lists/garycrawfordgc/latest-tv-shows
+- https://mdblist.com/lists/garycrawfordgc/top-movies-of-the-week
+- https://mdblist.com/lists/hdlists/latest-hd-mystery-movies-top-rated-from-1980-to-today
 
 ## British Film Institute (BFI)
 
 Use a BFI page under `/lists/`, like [10 great documentaries that play like thrillers](https://www.bfi.org.uk/lists/10-great-documentaries-that-play-like-thrillers). The plugin looks for film titles and release years in the headings and image captions. It can't read every BFI article as a list.
 
+**Examples**
+- https://www.bfi.org.uk/lists/10-great-films-about-dinner-parties
+- https://www.bfi.org.uk/lists/mel-brooks-five-essential-films
+- https://www.bfi.org.uk/lists/10-great-sci-fi-b-movies
+
 ## Steven Lu Popular Movies
 
 Use the [Popular Movies JSON feed](https://popular-movies-data.stevenlu.com/movies.json) or a feed filtered by review score. The [Popular Movies project](https://github.com/sjlu/popular-movies#readme) lists the feed addresses. Copy the feed address, not the GitHub project address.
 
+**Examples**
+- https://popular-movies-data.stevenlu.com/movies.json
+- https://popular-movies-data.stevenlu.com/all-movies.json
+- https://popular-movies-data.stevenlu.com/movies-metacritic-min50.json
+- https://popular-movies-data.stevenlu.com/movies-imdb-min8.json
+
 ## Trakt
 
-Try the [Popular Movies chart](https://app.trakt.tv/discover/popular?mode=movie) without signing in. See [Trakt lists and charts](Trakt-Lists-and-Charts) for more public links and help connecting your account.
+Public lists can be just used without signing in.
 
-## How Jellyfin titles match
+**Examples**
+- https://app.trakt.tv/discover/popular?mode=movie
 
-The plugin matches movies and whole TV series, not individual seasons or episodes. For most sources, the entry and the Jellyfin item must have the same media type and share at least one external ID. For example, a movie can match if it has the same TMDb ID in Jellyfin and on the list.
+If you [sign into your account](Trakt-Lists-and-Charts) you can make collections based on your private lists, watchlist, and discover.
 
-IMDb IDs can help match titles, but the plugin can't read lists from IMDb itself.
+**Examples**
+- https://app.trakt.tv/users/me/watchlist
+- https://app.trakt.tv/users/myusername/lists/test-list
 
-BFI is the exception: the title and release year need to match exactly one movie in your library. If two movies in Jellyfin have the same title and year, the plugin skips that entry.
+
