@@ -12,7 +12,7 @@ To sync without waiting, select the play button next to **Sync Magic Collections
 
 A managed collection is a collection that Magic Collections updates from a list URL. Each successful sync keeps only the titles that are both on the source list and matched in your library. Titles you add by hand can be removed at the next sync. **Removing a title from a collection doesn't delete its media files or take it out of your library.**
 
-If the list provides a description, the plugin copies it to the collection and can overwrite your edits. For a collection you want to curate yourself, keep it separate from the plugin.
+If the list provides a description, the plugin copies it to the collection and can overwrite your edits. 
 
 ## Stop syncing a list
 
