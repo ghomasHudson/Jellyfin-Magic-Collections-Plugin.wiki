@@ -1,6 +1,6 @@
-Magic Collections uses online lists to group movies and shows you already have in Jellyfin. It doesn't download media.
+Magic Collections uses online lists to group movies and shows you already have on your Jellyfin server. It doesn't download media.
 
-**New here?** [Install the plugin and sync your first collection](Getting-Started). You don't need an account on a list site to try a public list.
+Start with [installing the plugin and syncing your first collection](Getting-Started). You don't need an account on a list site to try a public list.
 
 ## Where to go next
 

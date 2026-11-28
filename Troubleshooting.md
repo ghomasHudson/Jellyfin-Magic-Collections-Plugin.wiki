@@ -1,8 +1,8 @@
 ## The plugin or sync task doesn't appear
 
-- Use Jellyfin Web and sign in with an administrator account.
-- If you can't find the plugin under **Available** or **Catalog**, check that the repository is enabled and that you copied the [repository URL](Getting-Started#1-install-magic-collections) into **Manage Repositories**, not into **Source list URLs**. Check your Jellyfin Server version and whether the server can reach GitHub.
-- If you installed the plugin but can't find its settings or the sync task, restart Jellyfin Server. If it's still missing, check **Dashboard → Logs** for errors from the restart.
+- If the plugin isn't listed under **Available** or **Catalog**, open **Manage Repositories**. Make sure the repository is enabled and uses the [correct URL](Getting-Started#1-install-magic-collections).
+- Your Jellyfin server needs to reach GitHub to load the plugin catalog. If Jellyfin runs in Docker, check that the container can reach GitHub, even if the link works in your browser.
+- If you installed the plugin but can't find its settings or sync task, restart your Jellyfin server. If it's still missing, check the server version and look for startup errors in **Dashboard → Logs**.
 
 ## The task ran but the collection is missing or empty
 

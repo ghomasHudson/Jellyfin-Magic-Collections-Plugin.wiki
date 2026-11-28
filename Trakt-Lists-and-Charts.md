@@ -10,7 +10,7 @@ Paste a link under **Source list URLs** in the Magic Collections settings, selec
 
 ## Connect your Trakt account
 
-**A private Trakt list does not become a private Jellyfin collection.** People who can see the collection in Jellyfin may see its name, description, and matching titles. The same goes for your watchlist and recommendations. Read the [privacy policy](Privacy-Policy) before connecting.
+You connect one Trakt account for your Jellyfin server. **A private Trakt list does not become a private Jellyfin collection.** If you share your server, anyone who can open the collection may see its name, description, and matching titles. The same goes for your watchlist and recommendations. Read the [privacy policy](Privacy-Policy) before connecting.
 
 1. Open **Dashboard → Plugins → Magic Collections**. Expand **Trakt** and select **Connect Trakt**. Leave the Client ID override blank unless you're using your own Trakt app.
 2. Select **Open Trakt and approve access**, then sign in on Trakt and approve the request.

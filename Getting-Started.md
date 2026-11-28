@@ -1,10 +1,8 @@
-This guide takes you from installing Magic Collections to seeing your first collection in Jellyfin.
+Set up Magic Collections on your Jellyfin server, then turn a public list into your first collection.
 
 ## Before you start
 
-- Sign in as an administrator in **Jellyfin Web**, the interface you open in a browser. If someone else runs the server, ask them to install and configure the plugin.
-- Magic Collections is built for Jellyfin Server 10.11.5. Check your server version on the **Dashboard**.
-- Make sure Jellyfin has scanned at least one movie or TV show that appears on the list you plan to use.
+Open your server in a browser and sign in with your Jellyfin admin account. Check your server version on the **Dashboard**: Magic Collections is built for Jellyfin Server 10.11.5.
 
 ## 1. Install Magic Collections
 
@@ -17,7 +15,7 @@ This guide takes you from installing Magic Collections to seeing your first coll
 
 3. Select **Add** (or **Save**), then return to **Plugins**.
 4. Under **Available** (or **Catalog**), search for **Magic Collections**. Open it and select **Install**.
-5. Restart the Jellyfin server. Refreshing your browser won't load the new plugin.
+5. On the **Dashboard**, select **Restart**. If you run Jellyfin in Docker, you can restart the container instead.
 
 ## 2. Add your first list
 
@@ -40,3 +38,5 @@ Syncing reads your saved lists and finds the matching titles in Jellyfin.
 3. When the task finishes, open **Collections** from Jellyfin's home screen. Look for **Popular Movies**, or the name of the list you chose.
 
 The plugin only creates the collection if at least one title matches. If you don't see it, [check the list and your library](Troubleshooting#the-task-ran-but-the-collection-is-missing-or-empty).
+
+By default, your server syncs every day at 03:00 in its local time, even when your browser is closed. You can [change the sync schedule](Managing-Collections#change-the-sync-schedule) in **Scheduled Tasks**.
